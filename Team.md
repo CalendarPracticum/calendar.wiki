@@ -1,7 +1,5 @@
 Идеальный производственный календарь
 
-https://docs.google.com/spreadsheets/d/15TjTng4-qXvi8DdjkAOsaUy_EdiTFnt5NX4VqUUfHf8/edit#gid=0
-
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
