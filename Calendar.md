@@ -4,7 +4,7 @@ https://docs.google.com/spreadsheets/d/15TjTng4-qXvi8DdjkAOsaUy_EdiTFnt5NX4VqUUf
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Роль на проекте | Фамилия Имя
 -- | --
