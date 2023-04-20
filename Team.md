@@ -2,7 +2,7 @@
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Роль на проекте | Фамилия    Имя    | Город | часовой пояс | Ник в Телеге | Ник для GitHub | Почта
 -- | -- | -- | -- | -- | -- | --
