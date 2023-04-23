@@ -5,7 +5,7 @@
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
 Роль на проекте | Фамилия    Имя    | Город | часовой пояс | Ник в Телеге | Ник для GitHub 
--- | -- | -- | -- | -- | -- 
+|:--:| :-- | -- | :--: | -- | -- 
 ментор ПМ | Наталия |   |   |@NatulkaZZZ | NatulkaZZZ |   |  
 ментор фронтенд | Мартынов Алекс | |  | @fenixdeveloper | FenixDeveloper |  
 ментор бэкенд | Шепак Валерий | Мск | |@Valeriy26stv | kmvpw | vschepak@gmail.com
