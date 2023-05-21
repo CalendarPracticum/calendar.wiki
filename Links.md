@@ -7,3 +7,9 @@
 Figma (старая, с комментариями) - https://www.figma.com/file/vz0r57DxdaScPcZsQGSa0t/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C?node-id=0-1&t=WpQSs5JNgzIhkOrF-0
 
 **Вопросы менторам** (каждая вкладка для своего направления) - https://docs.google.com/spreadsheets/d/1PcVc1otULNk6KETudnJfCgAJrUlE-uw1EAqlJDqJ_Lw/edit#gid=0
+
+**Документация API бэк** - http://193.107.236.224/api/v1/docs/
+
+**Админка бэк** - http://193.107.236.224/admin/
+
+**Инструмент QA** - https://qase.io/
