@@ -6,12 +6,14 @@
 
 Роль на проекте | Фамилия    Имя    | Город | часовой пояс | Ник в Телеге | Ник для GitHub 
 |:--:| :-- | -- | :--: | -- | -- 
-ментор ПМ | Наталия |   |   |@NatulkaZZZ | NatulkaZZZ |   |  
+
 ментор фронтенд | Мартынов Алекс | |  | @fenixdeveloper | FenixDeveloper |  
 ментор бэкенд | Шепак Валерий | Мск | |@Valeriy26stv | kmvpw | vschepak@gmail.com
 ментор QA | Беляков Василий |   |  |@burzumba | vls2693 |  
-проджект | Оронова Наталья | Спб  |+0 мск | @NataOronova | NataOronova | nata.oronova@yandex.ru
+куратор | Оронова Наталья | Спб  |+0 мск | @NataOronova | NataOronova | nata.oronova@yandex.ru
 проджект | Денисова Светлана | Москва  |+0 мск | @vetaveto4ka | VetaVeto4ka | vassavasilisa@gmail.com Vetaveto4ka22@yandex.ru
+проджект  | Любимова Дарья  | Буэнос Айрес  | -6 мск |@DariaLiubimova | LD23BA | lub1mka96@yandex.ru
+dashalubim96@gmail.com  |  
 тестировщик | Буянова Ольга | Домодедово (МО)  |+ 0 мск | @Olga_B_R | Role4ka | rovasput@mail.ru
 тестировщик |Никитин Станислав | Пенза  |+0 мск | @NikStanVl | Stan-Islav | egoruschok@yandex.ru
 тестировщик |Волкович Юля | СПб  |+0 мск |   | YuliaV365 | IuliyaVolkovich@yandex.ru
