@@ -7,8 +7,8 @@
 Роль на проекте | Фамилия    Имя    | Город | часовой пояс | Ник в Телеге | Ник для GitHub 
 |:--:| :-- | -- | :--: | -- | -- 
 
-ментор фронтенд | Мартынов Алекс | |  | @fenixdeveloper | FenixDeveloper |  
-ментор бэкенд | Шепак Валерий | Мск | |@Valeriy26stv | kmvpw | vschepak@gmail.com
+| ментор фронтенд | Мартынов Алекс | |  | @fenixdeveloper | FenixDeveloper |  
+| ментор бэкенд | Шепак Валерий | Мск | |@Valeriy26stv | kmvpw | vschepak@gmail.com
 ментор QA | Беляков Василий |   |  |@burzumba | vls2693 |  
 куратор | Оронова Наталья | Спб  |+0 мск | @NataOronova | NataOronova | nata.oronova@yandex.ru
 проджект | Денисова Светлана | Москва  |+0 мск | @vetaveto4ka | VetaVeto4ka | vassavasilisa@gmail.com Vetaveto4ka22@yandex.ru
