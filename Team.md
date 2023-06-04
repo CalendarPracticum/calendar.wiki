@@ -8,10 +8,11 @@
 ментор фронтенд | Мартынов Алексей | |  | [@fenixdeveloper](https://t.me/fenixdeveloper) | [FenixDeveloper](https://github.com/FenixDeveloper) |  
 ментор бэкенд | Шепак Валерий | Мск | | [@Valeriy26stv](https://t.me/Valeriy26stv) | [kmvpw](https://github.com/kmvpw) | vschepak@gmail.com
 ментор QA | Беляков Василий |   |  | [@burzumba](https://t.me/burzumba) | [vls2693](https://github.com/vls2693) |  
+ментор дизайн | Кириллов Александр | Спб  |+0 мск  | [@Alexander_Kirillov](https://t.me/Alexander_Kirillov) | [kirillov](https://github.com/kirillov) |  
 куратор | Оронова Наталья | Спб  |+0 мск | [@NataOronova](https://t.me/NataOronova) | [NataOronova](https://github.com/NataOronova) | nata.oronova@yandex.ru
 проджект | Денисова Светлана | Москва  |+0 мск | [@vetaveto4ka](https://t.me/vetaveto4ka) | [VetaVeto4ka](https://github.com/VetaVeto4ka) | vassavasilisa@gmail.com Vetaveto4ka22@yandex.ru
-проджект  | Любимова Дарья  | Буэнос Айрес  | -6 мск | [@DariaLiubimova](https://t.me/DariaLiubimova) | [LD23BA](https://github.com/LD23BA) | lub1mka96@yandex.ru dashalubim96@gmail.com
-тестировщик | Буянова Ольга | Домодедово (МО)  |+ 0 мск | [@Olga_B_R](https://t.me/Olga_B_R) | [Role4ka](https://github.com/Role4ka) | rovasput@mail.ru
+проджект  | Любимова Дарья  | Буэнос-Айрес  | -6 мск | [@DariaLiubimova](https://t.me/DariaLiubimova) | [LD23BA](https://github.com/LD23BA) | lub1mka96@yandex.ru dashalubim96@gmail.com
+тестировщик | Буянова Ольга | Домодедово (МО)  |+0 мск | [@Olga_B_R](https://t.me/Olga_B_R) | [Role4ka](https://github.com/Role4ka) | rovasput@mail.ru
 тестировщик |Никитин Станислав | Пенза  |+0 мск | [@NikStanVl](https://t.me/NikStanVl) | [Stan-Islav](https://github.com/Stan-Islav) | egoruschok@yandex.ru
 тестировщик |Волкович Юля | СПб  |+0 мск |   | [YuliaV365](https://github.com/YuliaV365) | IuliyaVolkovich@yandex.ru
 фронтенд | Зыбкин Евгений | Истра  |+0 мск | [@e_zybkin](https://t.me/e_zybkin) | [e-zybkin](https://github.com/e-zybkin) | zybkin.evgeniy@gmail.com
