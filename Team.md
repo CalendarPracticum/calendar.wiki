@@ -15,7 +15,7 @@
 тестировщик |Никитин Станислав | Пенза  |+0 мск | [@NikStanVl](https://t.me/NikStanVl) | [Stan-Islav](https://github.com/Stan-Islav) | egoruschok@yandex.ru
 тестировщик |Волкович Юля | СПб  |+0 мск |   | [YuliaV365](https://github.com/YuliaV365) | IuliyaVolkovich@yandex.ru
 фронтенд | Зыбкин Евгений | Истра  |+0 мск | [@e_zybkin](https://t.me/e_zybkin) | [e-zybkin](https://github.com/e-zybkin) | zybkin.evgeniy@gmail.com
-фронтенд | Ольга | Мармарис  |+0 мск | [@kalyazhinkova_olga](https://t.me/kalyazhinkova_olga) | [Kalyazhinkova](https://github.com/Kalyazhinkova) | oi.kalyazhinkova@yandex.ru
+фронтенд | Каляжинкова Ольга | Мармарис  |+0 мск | [@kalyazhinkova_olga](https://t.me/kalyazhinkova_olga) | [Kalyazhinkova](https://github.com/Kalyazhinkova) | oi.kalyazhinkova@yandex.ru
 фронтенд |Латкина Ольга | Новосибирск  |+4 мск | [@tr0lya](https://t.me/tr0lya) | [olgalatkina](https://github.com/olgalatkina) | olga_latkina@mail.ru
 бэкенд | Камышанов Владимир | Азов  |+0 мск | [@viator3m](https://t.me/viator3m) | [viator3m](https://github.com/viator3m) | job@kamyshanov.ru
 бэкенд |Ротанин Дмитрий | Астана  |+3 мск | [@annsjaw](https://t.me/annsjaw) | [Annsjaw](https://github.com/Annsjaw) | dmitry.rotanin@ya.ru
