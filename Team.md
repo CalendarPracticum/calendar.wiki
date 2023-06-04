@@ -8,7 +8,7 @@
 ментор фронтенд | Мартынов Алексей | |  | [@fenixdeveloper](https://t.me/fenixdeveloper) | [FenixDeveloper](https://github.com/FenixDeveloper) |  
 ментор бэкенд | Шепак Валерий | Мск | | [@Valeriy26stv](https://t.me/Valeriy26stv) | [kmvpw](https://github.com/kmvpw) | vschepak@gmail.com
 ментор QA | Беляков Василий |   |  | [@burzumba](https://t.me/burzumba) | [vls2693](https://github.com/vls2693) |  
-ментор дизайн | Кириллов Александр | Спб  |+0 мск  | [@Alexander_Kirillov](https://t.me/Alexander_Kirillov) | [kirillov](https://github.com/kirillov) |  
+ментор дизайн | Кириллов Александр | Спб  |+0 мск  | [@Alexander_Kirillov](https://t.me/Alexander_Kirillov) | [kirillov](https://github.com/kirillov) |  [kirmail@gmail.com](mailto:kirmail@gmail.com)
 куратор | Оронова Наталья | Спб  |+0 мск | [@NataOronova](https://t.me/NataOronova) | [NataOronova](https://github.com/NataOronova) | nata.oronova@yandex.ru
 проджект | Денисова Светлана | Москва  |+0 мск | [@vetaveto4ka](https://t.me/vetaveto4ka) | [VetaVeto4ka](https://github.com/VetaVeto4ka) | vassavasilisa@gmail.com Vetaveto4ka22@yandex.ru
 проджект  | Любимова Дарья  | Буэнос-Айрес  | -6 мск | [@DariaLiubimova](https://t.me/DariaLiubimova) | [LD23BA](https://github.com/LD23BA) | lub1mka96@yandex.ru dashalubim96@gmail.com
