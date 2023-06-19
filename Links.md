@@ -1,3 +1,5 @@
+**Ссылка на веб-приложение: http://mycalendaily.acceleratorpracticum.ru/**
+
 Заполняем информацию о своей **загруженности**, изучаем **план работ** и проведения **вебинаров**, анализируем **фич-лист** в Google таблице: https://docs.google.com/spreadsheets/d/16-o3fhi9wSPEjWImx_vy0Zus8E-Dq-OcmQtXHUKeR7A/edit#gid=0
 
 Доска **Миро** (пароль 12341234): https://miro.com/app/board/uXjVMUh98DQ=/ 
